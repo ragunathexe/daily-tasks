@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DailyTasks - My Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <p class="subtitle">YOUR PERSONAL PRODUCTIVITY SPACE</p>
+            <h1>DailyTasks <span>✦</span></h1>
+            <p id="date"></p>
+        </header>
+
+        <section class="todo-card">
+
+            <form id="todo-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    maxlength="150"
+                    required
+                >
+                <button type="submit" id="add-task">+ Add</button>
+            </form>
+
+            <div class="task-info">
+                <h2>My Tasks</h2>
+                <span id="items-left">0 tasks left</span>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="active">Active</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="todos-list"></ul>
+
+            <div class="empty-state" id="empty-state">
+                <div class="empty-icon">📝</div>
+                <h3>No tasks yet!</h3>
+                <p>Add your first task and get things done.</p>
+            </div>
+
+            <footer>
+                <span id="task-summary">Stay productive!</span>
+                <button id="clear-completed">Clear completed</button>
+            </footer>
+
+        </section>
+
+        <p class="footer-text">Small steps. Big achievements. ✨</p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

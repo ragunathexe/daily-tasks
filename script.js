@@ -179,3 +179,36 @@ todoForm.addEventListener("submit", addTask);
 
 // 12. Initial Display
 renderTodos();
+// Theme Toggle
+const themeToggle = document.getElementById("theme-toggle");
+
+// Load saved theme
+const savedTheme = localStorage.getItem("theme") || "light";
+
+document.documentElement.setAttribute("data-theme", savedTheme);
+
+// Update icon
+function updateThemeIcon() {
+    const currentTheme =
+        document.documentElement.getAttribute("data-theme");
+
+    themeToggle.textContent =
+        currentTheme === "dark" ? "☀️" : "🌙";
+}
+
+updateThemeIcon();
+
+// Switch theme
+themeToggle.addEventListener("click", () => {
+    const currentTheme =
+        document.documentElement.getAttribute("data-theme");
+
+    const newTheme =
+        currentTheme === "light" ? "dark" : "light";
+
+    document.documentElement.setAttribute("data-theme", newTheme);
+
+    localStorage.setItem("theme", newTheme);
+
+    updateThemeIcon();
+});

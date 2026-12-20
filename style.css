@@ -1,4 +1,20 @@
+:root {
+    --bg-color: #f8fafc;
+    --card-color: #ffffff;
+    --text-color: #172033;
+    --secondary-color: #64748b;
+    --border-color: #e2e8f0;
+    --button-color: #e2e8f0;
+}
 
+[data-theme="dark"] {
+    --bg-color: #111827;
+    --card-color: #1f2937;
+    --text-color: #f8fafc;
+    --secondary-color: #9ca3af;
+    --border-color: #374151;
+    --button-color: #374151;
+}
 * {
     margin: 0;
     padding: 0;
